@@ -1,0 +1,18 @@
+# Java
+*.class
+*.jar
+
+# Files produced by the Java demo
+java/stego.png
+java/watermarked.png
+stego.png
+watermarked.png
+
+# Keys exported from the web app
+*.pem
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
